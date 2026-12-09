@@ -1,0 +1,146 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="yn2aWfvdvIfAporKkfkT">
+    <mxGraphModel dx="2067" dy="920" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#1B1F24;" value="04. Sequence Diagram — Тауарды қабылдау" vertex="1">
+          <mxGeometry height="30" width="445.62" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="K" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=seqActorStick;verticalAlign=bottom;align=center;spacingBottom=4;size=90;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="Қоймашы" vertex="1">
+          <mxGeometry height="841" width="80" x="50" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UI" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;fontStyle=1;" value="Веб-интерфейс" vertex="1">
+          <mxGeometry height="841" width="135.31" x="261.96" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;fontStyle=1;" value="Қойма сервисі" vertex="1">
+          <mxGeometry height="841" width="134.54" x="473.04" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="DB" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;fontStyle=1;" value="Дерекқор" vertex="1">
+          <mxGeometry height="841" width="100" x="719.08" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="N" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;fontStyle=1;" value="Хабарлама сервисі" vertex="1">
+          <mxGeometry height="841" width="168.76" x="859.08" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="alt" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;fontStyle=1;fontSize=13;width=50;height=22;fillColor=#F2F4F7;strokeColor=#B8C0CC;fontColor=#1B1F24;" value="alt" vertex="1">
+          <mxGeometry height="544" width="993.84" x="42" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_condition" parent="alt" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="[Деректер дұрыс]" vertex="1">
+          <mxGeometry height="22" width="114.81" x="58" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_else" parent="alt" style="line;strokeWidth=1;dashed=1;fillColor=none;html=1;strokeColor=#B8C0CC;" vertex="1">
+          <mxGeometry height="8" width="993.84" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_else_condition" parent="alt" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="[Деректер қате]" vertex="1">
+          <mxGeometry height="20" width="107.58" x="8" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" edge="1" parent="1" source="K" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="UI" value="1. Жеткізілім деректерін енгізу">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="209.81" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg2" edge="1" parent="1" source="UI" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="S" value="2. Қабылдау сұрауын жіберу">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="434.96" y="234" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg3" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;align=left;spacingLeft=4;" target="S" value="3. Деректерді тексеру">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570.31" y="273" />
+              <mxPoint x="570.31" y="299" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg4" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="DB" value="4. Жеткізілім жазбасын сақтау">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654.7" y="386" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg5" edge="1" parent="1" source="DB" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="S" value="5. Жеткізілім ID қайтару">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654.7" y="425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg6" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="DB" value="6. Қоймадағы қор санын жаңарту">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654.7" y="464" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg7" edge="1" parent="1" source="DB" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="S" value="7. Жаңарту нәтижесі">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654.7" y="503" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg8" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="DB" value="8. Қозғалыс тарихын тіркеу">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654.7" y="542" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg9" edge="1" parent="1" source="DB" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="S" value="9. Тіркеу расталды">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654.7" y="581" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg10" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="N" value="10. Қабылдау туралы хабарлау">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="741.89" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg11" edge="1" parent="1" source="N" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="S" value="11. Хабарлама жіберілді">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="741.89" y="659" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg12" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="UI" value="12. Қабылдау сәтті аяқталды">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="434.96" y="698" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg13" edge="1" parent="1" source="UI" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="K" value="13. Нәтижені көрсету">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="209.81" y="737" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg14" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="UI" value="14. Қате туралы жауап">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="434.96" y="808" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg15" edge="1" parent="1" source="UI" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="K" value="15. Қате хабарламасын көрсету">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="209.81" y="847" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
