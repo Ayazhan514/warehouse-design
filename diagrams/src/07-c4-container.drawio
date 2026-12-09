@@ -1,0 +1,140 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="AJ5GUCyWmEUuvV2bavFV">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;C4Container\ntitle Қойма Smart жүйесінің C4 Container диаграммасы\n\nPerson(owner, \&quot;Кәсіп иесі\&quot;, \&quot;Жүйені басқарады және есептерді қарайды\&quot;)\nPerson(storekeeper, \&quot;Қоймашы\&quot;, \&quot;Тауар қабылдау мен қозғалысын тіркейді\&quot;)\nPerson(seller, \&quot;Сатушы\&quot;, \&quot;Қалдықты тексереді және сатылымды тіркейді\&quot;)\n\nSystem_Boundary(system, \&quot;Қойма Smart жүйесі\&quot;) {\n  Container(web, \&quot;Веб-интерфейс\&quot;, \&quot;HTML, CSS, JavaScript\&quot;, \&quot;Пайдаланушыға арналған интерфейс\&quot;)\n  Container(api, \&quot;Backend API\&quot;, \&quot;PHP / Laravel\&quot;, \&quot;Бизнес-логика, тексеру және сұраныстарды өңдеу\&quot;)\n  ContainerDb(db, \&quot;Дерекқор\&quot;, \&quot;MySQL / MariaDB\&quot;, \&quot;Тауарлар, қоймалар, қалдықтар, жеткізушілер және тапсырыстар\&quot;)\n  Container(report, \&quot;Есеп модулі\&quot;, \&quot;Backend module\&quot;, \&quot;Қалдық пен қозғалыс есептерін қалыптастырады\&quot;)\n}\n\nSystem_Ext(notification, \&quot;Хабарлама сервисі\&quot;, \&quot;Email/SMS ескертулерін жібереді\&quot;)\n\nRel(owner, web, \&quot;Жүйені басқарады\&quot;, \&quot;HTTPS\&quot;)\nRel(storekeeper, web, \&quot;Қабылдау деректерін енгізеді\&quot;, \&quot;HTTPS\&quot;)\nRel(seller, web, \&quot;Қалдық пен сатылымды қарайды\&quot;, \&quot;HTTPS\&quot;)\nRel(web, api, \&quot;API сұраныстары\&quot;, \&quot;HTTPS / JSON\&quot;)\nRel(api, db, \&quot;Деректерді оқу және жазу\&quot;, \&quot;SQL\&quot;)\nRel(api, report, \&quot;Есеп сұранысын береді\&quot;, \&quot;Ішкі шақыру\&quot;)\nRel(report, db, \&quot;Есеп деректерін оқиды\&quot;, \&quot;SQL\&quot;)\nRel(api, notification, \&quot;Ескерту жібереді\&quot;, \&quot;HTTPS / API\&quot;)&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="2">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="v_048935ac" parent="2" style="text;html=1;strokeColor=none;fillColor=none;fontSize=16;fontColor=light-dark(#333333,#cccccc);align=left;verticalAlign=top;spacingLeft=512;" value="Қойма Smart жүйесінің C4 Container диаграммасы" vertex="1">
+          <mxGeometry height="24" width="1524" x="10" y="10" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Кәсіп иесі&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Person]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Жүйені басқарады және есептерді&lt;br&gt;қарайды&lt;/div&gt;" mermaidId="n:owner" mermaidBaseStyle="shape=mermaidPerson;perimeter=mermaidPersonPerimeter;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Кәсіп иесі&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Person]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Жүйені басқарады және есептерді&lt;br&gt;қарайды&lt;/div&gt;" id="v_1c1ce4ca">
+          <mxCell parent="2" style="shape=mermaidPerson;perimeter=mermaidPersonPerimeter;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="185" width="216" x="140" y="172" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Қоймашы&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Person]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Тауар қабылдау мен қозғалысын&lt;br&gt;тіркейді&lt;/div&gt;" mermaidId="n:storekeeper" mermaidBaseStyle="shape=mermaidPerson;perimeter=mermaidPersonPerimeter;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Қоймашы&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Person]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Тауар қабылдау мен қозғалысын&lt;br&gt;тіркейді&lt;/div&gt;" id="v_f176cff8">
+          <mxCell parent="2" style="shape=mermaidPerson;perimeter=mermaidPersonPerimeter;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="185" width="216" x="456" y="172" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Сатушы&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Person]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Қалдықты тексереді және&lt;br&gt;сатылымды тіркейді&lt;/div&gt;" mermaidId="n:seller" mermaidBaseStyle="shape=mermaidPerson;perimeter=mermaidPersonPerimeter;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Сатушы&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Person]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Қалдықты тексереді және&lt;br&gt;сатылымды тіркейді&lt;/div&gt;" id="v_20fc5d90">
+          <mxCell parent="2" style="shape=mermaidPerson;perimeter=mermaidPersonPerimeter;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="185" width="216" x="772" y="172" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:16px;font-weight:bold;&quot;&gt;Қойма Smart жүйесі&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:normal;margin-top:4px;&quot;&gt;[SYSTEM]&lt;/div&gt;" mermaidId="n:system" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;strokeWidth=1;dashed=1;dashPattern=5 5;verticalAlign=top;align=center;spacingTop=2;fontSize=16;fontStyle=1;fontColor=#444444;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:16px;font-weight:bold;&quot;&gt;Қойма Smart жүйесі&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:normal;margin-top:4px;&quot;&gt;[SYSTEM]&lt;/div&gt;" id="v_798fc3c8">
+          <mxCell parent="2" style="rounded=1;absoluteArcSize=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;strokeWidth=1;dashed=1;dashPattern=5 5;verticalAlign=top;align=center;spacingTop=2;fontSize=16;fontStyle=1;fontColor=#444444;fontFamily=Open Sans,sans-serif;fixDash=1;" vertex="1">
+            <mxGeometry height="289" width="1264" x="140" y="466" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Веб-интерфейс&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Container: HTML, CSS, JavaScript]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Пайдаланушыға арналған&lt;br&gt;интерфейс&lt;/div&gt;" mermaidId="n:web" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Веб-интерфейс&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Container: HTML, CSS, JavaScript]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Пайдаланушыға арналған&lt;br&gt;интерфейс&lt;/div&gt;" id="v_1786e0e4">
+          <mxCell parent="v_798fc3c8" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="99" width="216" x="50" y="100" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Backend API&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Container: PHP / Laravel]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Бизнес-логика, тексеру және&lt;br&gt;сұраныстарды өңдеу&lt;/div&gt;" mermaidId="n:api" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Backend API&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Container: PHP / Laravel]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Бизнес-логика, тексеру және&lt;br&gt;сұраныстарды өңдеу&lt;/div&gt;" id="v_413c9c08">
+          <mxCell parent="v_798fc3c8" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="99" width="216" x="366" y="100" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Дерекқор&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Container: MySQL / MariaDB]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Тауарлар, қоймалар,&lt;br&gt;қалдықтар, жеткізушілер және&lt;br&gt;тапсырыстар&lt;/div&gt;" mermaidId="n:db" mermaidBaseStyle="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15.84;spacingTop=13;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Дерекқор&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Container: MySQL / MariaDB]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Тауарлар, қоймалар,&lt;br&gt;қалдықтар, жеткізушілер және&lt;br&gt;тапсырыстар&lt;/div&gt;" id="v_67662b34">
+          <mxCell parent="v_798fc3c8" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15.84;spacingTop=13;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="139" width="216" x="682" y="100" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Есеп модулі&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Container: Backend module]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Қалдық пен қозғалыс есептерін&lt;br&gt;қалыптастырады&lt;/div&gt;" mermaidId="n:report" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Есеп модулі&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Container: Backend module]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Қалдық пен қозғалыс есептерін&lt;br&gt;қалыптастырады&lt;/div&gt;" id="v_07b72b80">
+          <mxCell parent="v_798fc3c8" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="99" width="216" x="998" y="100" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Хабарлама сервисі&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Email/SMS ескертулерін жібереді&lt;/div&gt;" mermaidId="n:notification" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#8A8A8A;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Хабарлама сервисі&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Email/SMS ескертулерін жібереді&lt;/div&gt;" id="v_fff10cd0">
+          <mxCell parent="2" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#8A8A8A;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="87" width="216" x="1088" y="172" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;text-align:left;&quot;&gt;Жүйені басқарады&lt;br&gt;&lt;i&gt;[HTTPS]&lt;/i&gt;&lt;/div&gt;" mermaidId="e:owner-&gt;web#0" mermaidBaseStyle="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0.6525637813687418;exitY=1;entryX=0.5440851299060254;entryY=0;align=center;verticalAlign=middle;" mermaidBaseValue="&lt;div style=&quot;text-align:left;&quot;&gt;Жүйені басқарады&lt;br&gt;&lt;i&gt;[HTTPS]&lt;/i&gt;&lt;/div&gt;" id="e_e3711764">
+          <mxCell edge="1" parent="2" source="v_1c1ce4ca" style="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0.6525637813687418;exitY=1;entryX=0.5440851299060254;entryY=0;align=center;verticalAlign=middle;" target="v_1786e0e4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="51.5" y="8.5" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;text-align:left;&quot;&gt;Қабылдау деректерін енгізеді&lt;br&gt;&lt;i&gt;[HTTPS]&lt;/i&gt;&lt;/div&gt;" mermaidId="e:storekeeper-&gt;web#1" mermaidBaseStyle="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0.3474362186312579;exitY=1;entryX=0.7842730790491985;entryY=0;align=center;verticalAlign=middle;" mermaidBaseValue="&lt;div style=&quot;text-align:left;&quot;&gt;Қабылдау деректерін енгізеді&lt;br&gt;&lt;i&gt;[HTTPS]&lt;/i&gt;&lt;/div&gt;" id="e_25bf9de0">
+          <mxCell edge="1" parent="2" source="v_f176cff8" style="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0.3474362186312579;exitY=1;entryX=0.7842730790491985;entryY=0;align=center;verticalAlign=middle;" target="v_1786e0e4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="39.589190462568794" y="8.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="488" y="462" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;text-align:left;&quot;&gt;Қалдық пен сатылымды қарайды&lt;br&gt;&lt;i&gt;[HTTPS]&lt;/i&gt;&lt;/div&gt;" mermaidId="e:seller-&gt;web#2" mermaidBaseStyle="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0.04230865589377423;exitY=1;entryX=1;entryY=0.023320158102766907;align=center;verticalAlign=middle;" mermaidBaseValue="&lt;div style=&quot;text-align:left;&quot;&gt;Қалдық пен сатылымды қарайды&lt;br&gt;&lt;i&gt;[HTTPS]&lt;/i&gt;&lt;/div&gt;" id="e_76f8c8c8">
+          <mxCell edge="1" parent="2" source="v_20fc5d90" style="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0.04230865589377423;exitY=1;entryX=1;entryY=0.023320158102766907;align=center;verticalAlign=middle;" target="v_1786e0e4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1.2846674182638083" y="8.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="687" y="463" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;text-align:left;&quot;&gt;API сұраныстары&lt;br&gt;&lt;i&gt;[HTTPS / JSON]&lt;/i&gt;&lt;/div&gt;" mermaidId="e:web-&gt;api#3" mermaidBaseStyle="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=1;exitY=0.6273584905660379;entryX=0;entryY=0.7596153846153848;align=center;verticalAlign=middle;" mermaidBaseValue="&lt;div style=&quot;text-align:left;&quot;&gt;API сұраныстары&lt;br&gt;&lt;i&gt;[HTTPS / JSON]&lt;/i&gt;&lt;/div&gt;" id="e_1b5423b0">
+          <mxCell edge="1" parent="2" source="v_1786e0e4" style="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=1;exitY=0.6273584905660379;entryX=0;entryY=0.7596153846153848;align=center;verticalAlign=middle;" target="v_413c9c08">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="73.5" y="8.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="431" y="635" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;text-align:left;&quot;&gt;Деректерді оқу және жазу&lt;br&gt;&lt;i&gt;[SQL]&lt;/i&gt;&lt;/div&gt;" mermaidId="e:api-&gt;db#4" mermaidBaseStyle="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=1;exitY=0.678816466552316;entryX=0;entryY=0.6849059214167129;align=center;verticalAlign=middle;" mermaidBaseValue="&lt;div style=&quot;text-align:left;&quot;&gt;Деректерді оқу және жазу&lt;br&gt;&lt;i&gt;[SQL]&lt;/i&gt;&lt;/div&gt;" id="e_16c3c082">
+          <mxCell edge="1" parent="2" source="v_413c9c08" style="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=1;exitY=0.678816466552316;entryX=0;entryY=0.6849059214167129;align=center;verticalAlign=middle;" target="v_67662b34">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="97" y="8.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="747" y="647" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;text-align:left;&quot;&gt;Есеп сұранысын береді&lt;br&gt;&lt;i&gt;[Ішкі шақыру]&lt;/i&gt;&lt;/div&gt;" mermaidId="e:api-&gt;report#5" mermaidBaseStyle="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=1;exitY=0.5729729729729733;entryX=0;entryY=0.6030534351145039;align=center;verticalAlign=middle;" mermaidBaseValue="&lt;div style=&quot;text-align:left;&quot;&gt;Есеп сұранысын береді&lt;br&gt;&lt;i&gt;[Ішкі шақыру]&lt;/i&gt;&lt;/div&gt;" id="e_997d705c">
+          <mxCell edge="1" parent="2" source="v_413c9c08" style="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=1;exitY=0.5729729729729733;entryX=0;entryY=0.6030534351145039;align=center;verticalAlign=middle;" target="v_07b72b80">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="170" y="8.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="826" y="624" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;text-align:left;&quot;&gt;Есеп деректерін оқиды&lt;br&gt;&lt;i&gt;[SQL]&lt;/i&gt;&lt;/div&gt;" mermaidId="e:report-&gt;db#6" mermaidBaseStyle="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0;exitY=0.8645104895104895;entryX=1;entryY=0.5907085652232932;align=center;verticalAlign=middle;" mermaidBaseValue="&lt;div style=&quot;text-align:left;&quot;&gt;Есеп деректерін оқиды&lt;br&gt;&lt;i&gt;[SQL]&lt;/i&gt;&lt;/div&gt;" id="e_269925b2">
+          <mxCell edge="1" parent="2" source="v_07b72b80" style="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0;exitY=0.8645104895104895;entryX=1;entryY=0.5907085652232932;align=center;verticalAlign=middle;" target="v_67662b34">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="39" y="8.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="1113" y="650" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;text-align:left;&quot;&gt;Ескерту жібереді&lt;br&gt;&lt;i&gt;[HTTPS / API]&lt;/i&gt;&lt;/div&gt;" mermaidId="e:api-&gt;notification#7" mermaidBaseStyle="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0.9511412268188301;exitY=0;entryX=0.28476136790680195;entryY=1;align=center;verticalAlign=middle;" mermaidBaseValue="&lt;div style=&quot;text-align:left;&quot;&gt;Ескерту жібереді&lt;br&gt;&lt;i&gt;[HTTPS / API]&lt;/i&gt;&lt;/div&gt;" id="e_b35d5bfa">
+          <mxCell edge="1" parent="2" source="v_413c9c08" style="endArrow=block;html=1;strokeColor=#444444;strokeWidth=1;curved=1;fontSize=12;fontColor=#444444;fontFamily=Open Sans,sans-serif;labelBackgroundColor=none;exitX=0.9511412268188301;exitY=0;entryX=0.28476136790680195;entryY=1;align=center;verticalAlign=middle;" target="v_fff10cd0">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="156.51548761875048" y="8.5" as="offset" />
+              <Array as="points">
+                <mxPoint x="821" y="413" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
