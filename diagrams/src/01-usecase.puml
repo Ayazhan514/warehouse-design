@@ -1,0 +1,62 @@
+
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam actorStyle awesome
+
+title «Қойма Smart» жүйесінің Use Case диаграммасы
+
+actor "Кәсіпорын иесі\n(Owner)" as Owner
+actor "Қоймашы\n(Storekeeper)" as Storekeeper
+actor "Сатушы\n(Seller)" as Seller
+
+rectangle "Қойма Smart жүйесі" {
+
+  usecase "Жүйеге кіру" as UC1
+  usecase "Пайдаланушыларды\nбасқару" as UC2
+  usecase "Тауарларды басқару" as UC3
+  usecase "Тауарды іздеу" as UC4
+  usecase "Штрихкод арқылы\nіздеу" as UC5
+  usecase "Тауар қабылдау" as UC6
+  usecase "Тауар шығысын\nтіркеу" as UC7
+  usecase "Қалдықтарды\nбақылау" as UC8
+  usecase "Минималды қалдықты\nбелгілеу" as UC9
+  usecase "Ескерту алу" as UC10
+  usecase "Түгендеу жүргізу" as UC11
+  usecase "Жеткізушілерді\nбасқару" as UC12
+  usecase "Тапсырыс жобасын\nқалыптастыру" as UC13
+  usecase "Ашық тапсырысты\nтексеру" as UC14
+  usecase "Тапсырысты растау" as UC15
+  usecase "Есептерді қарау" as UC16
+}
+
+Owner --> UC1
+Owner --> UC2
+Owner --> UC3
+Owner --> UC8
+Owner --> UC9
+Owner --> UC10
+Owner --> UC12
+Owner --> UC13
+Owner --> UC15
+Owner --> UC16
+
+Storekeeper --> UC1
+Storekeeper --> UC3
+Storekeeper --> UC4
+Storekeeper --> UC5
+Storekeeper --> UC6
+Storekeeper --> UC7
+Storekeeper --> UC8
+Storekeeper --> UC11
+
+Seller --> UC1
+Seller --> UC4
+Seller --> UC5
+Seller --> UC8
+
+UC13 .> UC14 : <<include>>
+UC13 .> UC10 : <<include>>
+
+@enduml
