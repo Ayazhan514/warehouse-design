@@ -1,1 +1,5 @@
-Figma сілтемесі: (кейін қосылады)
+Figma прототипі: https://www.figma.com/design/R3ET92T194svaEvaP2sOql
+
+Жоба: Қойма Smart
+Нұсқа: 22
+Экран саны: 8 негізгі экран + Design System
